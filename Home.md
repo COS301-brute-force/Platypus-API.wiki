@@ -8,7 +8,7 @@ Welcome to the Platypus-API wiki!
 Build
 
 ```shell
-docker build -t compiax/platypus-api:source-latest .
+docker build -t cos301-brute-force/platypus-api:source-latest .
 ```
 
 Run database
@@ -34,7 +34,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
-  compiax/platypus-api:source-latest
+  cos301-brute-force/platypus-api:source-latest
 ```
 
 Run tests
@@ -50,7 +50,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
-  compiax/platypus-api:source-latest npm test
+  cos301-brute-force/platypus-api:source-latest npm test
 ```
 
 **Environment: `dev`**
@@ -58,7 +58,7 @@ docker run \
 Build
 
 ```shell
-docker build -t compiax/platypus-api:dev-latest .
+docker build -t cos301-brute-force/platypus-api:dev-latest .
 ```
 
 Run database
@@ -84,7 +84,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
-  compiax/platypus-api:dev-latest
+  cos301-brute-force/platypus-api:dev-latest
 ```
 
 Run tests
@@ -100,7 +100,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
-  compiax/platypus-api:dev-latest npm test
+  cos301-brute-force/platypus-api:dev-latest npm test
 ```
 
 ## Docker Swarm
