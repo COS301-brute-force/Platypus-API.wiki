@@ -16,6 +16,7 @@ Run database
 ```shell
 docker run \
   -itd \
+  --rm \
   --name platypus-db-source \
   -p 27017 \
   library/mongo:3.0.14
