@@ -1,0 +1,1 @@
+This is the API for the Split Bill application in development by team Brute Force.
