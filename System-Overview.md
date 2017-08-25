@@ -1,1 +1,4 @@
-This is the API for the Split Bill application in development by team Brute Force.
+## This is the API for the Split Bill application in development by team Brute Force.  
+The purpose of this API is to run on a dedicated server and manage connection and communication between devices.  
+The API facilitates all the functions required by the mobile interface in order to create and join sessions for multiple users. The API also passes the image of the bill to the OCR component of the system, and receives back the object containing all the information about what is on the bill. This information is passed back to the mobile interface for all users that are in the same session.  
+The API manages the database on the server that stores the open sessions that users are able to join. These sessions in the database store the Bill information and the users that are a part of the session.  
