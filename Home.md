@@ -6,8 +6,8 @@ Wanrick Willemse
 Duart Breedt  
 Linda Potgieter  
   
-* [[System Overview|System Overview]]  
-* [[System Configuration|System Configuration]]
-* [[Installation|Installation]]
-* [[Getting Started|Getting Started]]
-* [[Using the System|Using the System]]
+1. [[System Overview|System Overview]]  
+1. [[System Configuration|System Configuration]]
+1. [[Installation|Installation]]
+1. [[Getting Started|Getting Started]]
+1. [[Using the System|Using the System]]
