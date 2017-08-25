@@ -1,0 +1,2 @@
+While the API is being run in development mode, there are debug messages that are output to the console. These messages are there to see what code is being called when, with details about the function call, data being passed, and generally what is currently happening.  
+This allows the developer to monitor how the system is executing and be able to see exactly what is going on. This proved valuable feedback to assist in debugging and ensuring correct execution of the system.
