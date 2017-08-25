@@ -11,4 +11,4 @@
 1. [[System Configuration|System Configuration]]
 1. [[Installation|Installation]]
 1. [[Getting Started|Getting Started]]
-1. [[Using the System|Using the System]]
+1. [[Troubleshooting|Troubleshooting]]
