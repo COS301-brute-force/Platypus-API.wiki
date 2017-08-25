@@ -1,7 +1,7 @@
 ## Initial Software Requirements
 1. Ensure Docker is installed on the computer that will run the server. Get Docker [here](https://docs.docker.com/engine/installation/).
 1. Note the IP address of this computer on the network so that Platypus-Mobile can be set to connect to it.
-
+1. Follow the instructions for [Platypus-OCR](https://github.com/COS301-brute-force/Platypus-OCR/wiki/Installation-Details) to set up the OCR component for this API to connect to.
 
 ## Docker
 The following commands must be run in order to get the API up and running on the server. Due to the nature of Docker, it will download all dependencies and run them. Please be patient.
