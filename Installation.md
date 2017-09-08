@@ -42,6 +42,10 @@ docker run \
 ```
 
 Run tests
+```shell
+docker exec -it platypus-api-source /bin/bash
+```
+
 
 ```shell
 docker run \
