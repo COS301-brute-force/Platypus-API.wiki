@@ -43,6 +43,20 @@ docker run \
 
 Run tests
 ```shell
+docker run \
+  -itd \
+  --rm \
+  -e "NODE_ENV=source" \
+  -e "DEBUG=platypus-api*" \
+  --name platypus-api-source \
+  --link platypus-db-source \
+  -v /home/node/platypus-api/node_modules \
+  -v $(pwd):/home/node/platypus-api \
+  -p 3000:3000 \
+  cos301-brute-force/platypus-api:source-latest
+```
+
+```shell
 docker exec -it platypus-api-source /bin/bash
 ```
 
