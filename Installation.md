@@ -38,6 +38,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
+  -p 3002:3002 \
   cos301-brute-force/platypus-api:source-latest
 ```
 
@@ -53,6 +54,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
+  -p 3002:3002 \
   cos301-brute-force/platypus-api:source-latest
 ```
 
@@ -72,6 +74,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
+  -p 3002:3002 \
   cos301-brute-force/platypus-api:source-latest npm test
 ```
 
@@ -106,6 +109,7 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
+  -p 3002:3002 \
   cos301-brute-force/platypus-api:dev-latest
 ```
 
@@ -122,5 +126,6 @@ docker run \
   -v /home/node/platypus-api/node_modules \
   -v $(pwd):/home/node/platypus-api \
   -p 3000:3000 \
+  -p 3002:3002 \
   cos301-brute-force/platypus-api:dev-latest npm test
 ```
